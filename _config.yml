@@ -1,6 +1,6 @@
 title: Harrison Dandridge
 description: Portfolio and Projects
-remote_theme: pages-themes/slate
+remote_theme: pages-themes/minimal@v0.2.0
 
 # Enable GitHub Pages plugin
 plugins:
