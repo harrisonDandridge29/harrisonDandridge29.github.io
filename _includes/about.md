@@ -1,4 +1,4 @@
-# About Me
+## About Me
 
 I am a graduate student with a BA in Geography and Urban Studies from Temple University, currently enrolled in Temple University's Master's program in Geospatial Data Science.
 
