@@ -1,6 +1,5 @@
 ---
 layout: story
-hero_image: /assets/img/hero.jpg
 ---
 
 {% capture about %}{% include about.md %}{% endcapture %}
