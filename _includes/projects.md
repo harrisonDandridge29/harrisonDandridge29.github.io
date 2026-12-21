@@ -1,5 +1,5 @@
-# Projects
-**Indiviual Research**
+## Projects
+**Individual Research**
 
 | Year | Project | Details |
 |------|---------|---------|
