@@ -1,8 +1,8 @@
 ## About Me
 
-I am a graduate student with a BA in Geography and Urban Studies from Temple University, currently enrolled in Temple University's Master's program in Geospatial Data Science.
+I am a Professional Science Master's student in Geospatial Data Science at Temple University (expected Dev 2027), Where I also earned my B.A. in Geography and Urban Studies, *summa cum laude*.
 
-- **Current role:** Student-Athlete at Temple University on the Men's Soccer Team
+- **Current role:** Team Captain, NCAA Division I Men's Soccer at Temple University
 - **Experience:** Environmental Data Intern at Paces \| GIS Intern with the City of Roanoke
 - **Interests:** GIS, Web mapping, Environmental Analysis, Data Analytics
 
