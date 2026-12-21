@@ -6,4 +6,4 @@ I am a graduate student with a BA in Geography and Urban Studies from Temple Uni
 - **Experience:** Environmental Data Intern at Paces \| GIS Intern with the City of Roanoke
 - **Interests:** GIS, Web mapping, Environmental Analysis, Data Analytics
 
-<a href="Projects/Dandridge_Resume_2026.pdf"><img src="https://img.shields.io/badge/Resume-Download-blue?style=for-the-badge" height ="29"></a>
+<a href="Projects/Dandridge_CV.pdf"><img src="https://img.shields.io/badge/Resume-Download-red?style=for-the-badge" height ="29"></a>
