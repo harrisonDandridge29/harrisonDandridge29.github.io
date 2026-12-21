@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/story.css' | relative_url }}">
+</head>
+<body>
+  <header class="hero" style="background-image:url('{{ page.hero_image | relative_url }}')">
+    <div class="hero-text">
+      <h1>{{ site.title }}</h1>
+      <p>{{ site.description }}</p>
+    </div>
+  </header>
+
+  <nav class="ribbon-nav">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main id="content">{{ content }}</main>
+
+  <footer>© {{ 'now' | date: '%Y' }} Harrison Dandridge</footer>
+
+  <script>
+    const panels = document.querySelectorAll('.panel');
+    const links  = document.querySelectorAll('.ribbon-nav a');
+    function show(id) {
+      if (!document.getElementById(id)) id = panels[0].id;
+      panels.forEach(p => p.hidden = p.id !== id);
+      links.forEach(a => a.classList.toggle('active', a.hash === '#' + id));
+    }
+    links.forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      history.pushState(null, '', a.hash);
+      show(a.hash.slice(1));
+      document.querySelector('.ribbon-nav').scrollIntoView({behavior: 'smooth'});
+    }));
+    window.addEventListener('popstate', () => show(location.hash.slice(1)));
+    show(location.hash.slice(1));
+  </script>
+</body>
+</html>
+
+2. Create assets/css/story.css:
+
+css
+:root { --accent:#9D2235; --dark:#1e2328; }
+html { scroll-behavior:smooth; }
+body { margin:0; font-family:Inter, Arial, sans-serif; color:#222; line-height:1.6; }
+
+.hero { height:70vh; background:#1e2328 center/cover no-repeat; background-attachment:fixed;
+        position:relative; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; }
+.hero::before { content:""; position:absolute; inset:0; background:rgba(0,0,0,.45); }
+.hero-text { position:relative; }
+.hero h1 { font-size:clamp(2.5rem,6vw,4.5rem); font-weight:800; margin:0; }
+.hero p { font-size:1.25rem; opacity:.9; }
+
+.ribbon-nav { position:sticky; top:0; z-index:10; display:flex; justify-content:center; gap:2rem;
+              padding:1rem; background:#fff; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.ribbon-nav a { color:var(--dark); text-decoration:none; font-weight:600; padding-bottom:4px; }
+.ribbon-nav a:hover, .ribbon-nav a.active { color:var(--accent); border-bottom:3px solid var(--accent); }
+
+main { max-width:960px; margin:0 auto; padding:3rem 1.5rem; min-height:70vh; }
+.panel { animation:fade .4s ease; }
+@keyframes fade { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
+main a { color:var(--accent); }
+
+/* your Projects tables */
+table { width:100%; border-collapse:collapse; margin:1rem 0 2rem; font-size:.95rem; }
+th, td { text-align:left; padding:.6rem; border-bottom:1px solid #ddd; vertical-align:top; }
+th { background:#f4f4f2; }
+
+footer { text-align:center; padding:2rem; font-size:.9rem; color:#777; }
+@media (max-width:700px) { .hero { background-attachment:scroll; height:50vh; } table { font-size:.85rem; } }
