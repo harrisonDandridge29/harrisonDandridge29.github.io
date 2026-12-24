@@ -23,5 +23,5 @@ layout: story
   </div>
 </section>
 
-<section id="about"    class="panel">{{ about | markdownify }}</section>
+<section id="about"    class="panel" hidden>{{ about | markdownify }}</section>
 <section id="contact"  class="panel" hidden>{{ contact | markdownify }}</section>
