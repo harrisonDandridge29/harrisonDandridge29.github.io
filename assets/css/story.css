@@ -10,12 +10,12 @@ body { margin:0; font-family:Inter, Arial, sans-serif; color:var(--ink); backgro
 .hero p { font-size:1.25rem; opacity:.9; }
 
 .avatar { width:160px; height:160px; border-radius:50%;object-fit:cover;
-          border:4px solid var(--gold); box-shadow:0 4px 16px rgba(0,0,0,.4); margin-bottom:1rem; }
+          border:4px solid var(--green); box-shadow:0 4px 16px rgba(0,0,0,.4); margin-bottom:1rem; }
 
 .ribbon-nav { position:sticky; top:0; z-index:10; display:flex; justify-content:center; gap:2rem;
               padding:1rem; background:var(--lightgreen); box-shadow:0 2px 8px rgba(43,42,34,.12); }
 .ribbon-nav a { color:var(--black); text-decoration:none; font-weight:600; padding-bottom:4px; }
-.ribbon-nav a.hover{ border-bottom:3px solid var(--green);}
+.ribbon-nav a:hover { border-bottom:3px solid var(--green);}
 .ribbon-nav a.active { color:var(--darkgreen); border-bottom:3px solid var(--green); }
 
 main { max-width:960px; margin:0 auto; padding:3rem 1.5rem; min-height:70vh; }
