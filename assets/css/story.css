@@ -15,7 +15,7 @@ body { margin:0; font-family:Inter, Arial, sans-serif; color:var(--ink); backgro
 .ribbon-nav { position:sticky; top:0; z-index:10; display:flex; justify-content:center; gap:2rem;
               padding:1rem; background:var(--lightgreen); box-shadow:0 2px 8px rgba(43,42,34,.12); }
 .ribbon-nav a { color:var(--black); text-decoration:none; font-weight:600; padding-bottom:4px; }
-.ribbon-nav a:hover, .ribbon-nav a.active { color:var(--gold); border-bottom:3px solid var(--darkgreen); }
+.ribbon-nav a:hover, .ribbon-nav a.active { color:var(--darkgreen); border-bottom:3px solid var(--darkgreen); }
 
 main { max-width:960px; margin:0 auto; padding:3rem 1.5rem; min-height:70vh; }
 .panel { animation:fade .4s ease; }
