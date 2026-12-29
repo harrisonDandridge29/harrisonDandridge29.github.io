@@ -1,12 +1,12 @@
 :root { --cream:#f1f1d8; --lightgreen:#c4cfbf; --green:#81754d; --darkgreen:#5c5335; --rose:#e2babb; --black:#2b2a22; --gold:#cba660;}
 body { margin:0; font-family:Inter, Arial, sans-serif; color:var(--black); background:var(--cream); line-height:1.6; }
+main { padding:3rem 2.5rem; max-width:1100px; width:100%; box-sizing:border-box; }
 
-.page { display:grid; grid-template-columns:280px 1fr; gap:3rem; max-width:1200px; margin:0 auto; padding:3rem 1.5rem; }
+.page { display:grid; grid-template-columns:300px 1fr; min-height:100vh; }
 
 /* sidebar */
-.sidebar { position:sticky; top:2rem; align-self:start; text-align:center;
-           background:var(--darkgreen); color:var(--cream); padding:2rem 1.5rem;
-           border-radius:16px; box-shadow:0 6px 20px rgba(43,42,34,.2); }
+.sidebar { position:sticky; top:0; height:100vh; overflow-y:auto; box-sizing:border-box; align-self:start; text-align:center;
+           background:var(--darkgreen); color:var(--cream); padding:3rem 1.75rem; }
 .avatar { width:150px; height:150px; border-radius:16px; object-fit:cover;
           border:3px solid var(--rose); box-shadow:0 4px 14px rgba(0,0,0,.3); }
 .sidebar h1 { font-size:1.6rem; margin:1rem 0 .25rem; letter-spacing:.02em; color:var(--cream); }
@@ -25,8 +25,9 @@ body { margin:0; font-family:Inter, Arial, sans-serif; color:var(--black); backg
 
 /* filters */
 .filters { display:flex; gap:.5rem; justify-content:flex-end; flex-wrap:wrap; margin-bottom:1.25rem; }
+.pill { font:inherit; font-size:.8rem; padding:.3rem .9rem; border-radius:999px; border:1.5px solid var(--green); background:transparent; color:var(--darkgreen); cursor:pointer; }
 .pill:hover { background:var(--rose); color:var(--black); border-color:var(--rose); }
-.pill.active { background:var(--green); color:#fff; }
+.pill.active { background:var(--green); color:#fff; border-color:var(--green); }
 
 /* masonry grid */
 .grid { columns:3 240px; column-gap:1.25rem; }
@@ -47,9 +48,10 @@ main a { color:var(--darkgreen); text-decoration-color:var(--gold); text-underli
 
 @media (max-width:800px) {
   .page { grid-template-columns:1fr; gap:1.5rem; }
-  .sidebar { position:static; }
+  .sidebar { position:static; height:auto; overflow:visible; padding:2rem 1.5rem; }
+           main { padding:2rem 1.25rem; }
   .side-nav { display:flex; justify-content:center; gap:1.5rem; }
   .grid { columns:2 150px; }
-  .tile-info { opacity:1; }                          /* phones can't hover, so always show titles */
+  .tile-info { opacity:1; }         
   .filters { justify-content:center; }
 }
