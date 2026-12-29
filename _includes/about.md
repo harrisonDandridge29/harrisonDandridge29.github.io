@@ -4,4 +4,4 @@ I am a Professional Science Master's student in Geospatial Data Science at Templ
 
 - **Current role:** Team Captain, NCAA Division I Men's Soccer at Temple University
 - **Experience:** Environmental Data Intern at Paces \| GIS Intern with the City of Roanoke
-- **Interests:** GIS, Web mapping, Environmental Analysis, Data Analytics
+- **Interests:** Geospatial Data Analytics, Web mapping, Environmental Analysis, and anything to do with GIS
